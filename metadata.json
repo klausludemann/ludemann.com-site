@@ -1,0 +1,8 @@
+{
+  "name": "Ludemann.com WIP",
+  "description": "A simple, elegant landing page for ludemann.com featuring an animated Sardinian beach hero image with moving water and clouds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
