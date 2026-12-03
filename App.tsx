@@ -148,8 +148,8 @@ const App: React.FC = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
         >
-          <h1 className="text-5xl md:text-7xl font-extralight text-slate-900 tracking-[0.2em] lowercase">
-            ludemann
+          <h1 className="text-3xl sm:text-5xl md:text-7xl font-extralight text-slate-900 tracking-[0.2em] lowercase px-4">
+            ludemann.com
           </h1>
           
           <div className="mt-12">
